@@ -1,0 +1,9 @@
+venv/
+
+**/venv/  # Ignorar qualquer pasta venv em qualquer lugar do projeto
+
+*.csv
+*.xls
+*.xlsx
+*.doc
+*.docx

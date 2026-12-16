@@ -1,7 +1,7 @@
 import pandas as pd
 from sqlalchemy import create_engine
 
-host = 'localhost'  # 127.0.0.1
+host = 'localhost'  # IP 127.0.0.1
 user = 'root'
 password = ''
 database = 'bd_aula15_out2026'
